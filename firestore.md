@@ -28,11 +28,14 @@
       - grade: number
       - attendance: number
       - numberOfTimes: number
+      - createdAt: timestamp
+      - updatedAt: timestamp
 
 - notifications
 
   - notificationId: string
     - name: string
     - body: string
-    - time: string
     - url: string
+    - createdAt: timestamp
+    - updatedAt: timestamp
