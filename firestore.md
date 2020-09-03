@@ -34,8 +34,9 @@
 - notifications
 
   - notificationId: string
-    - name: string
+    - title: string
     - body: string
     - url: string
+    - teacher: string
     - createdAt: timestamp
     - updatedAt: timestamp
