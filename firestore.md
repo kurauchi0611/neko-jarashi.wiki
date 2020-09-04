@@ -24,12 +24,14 @@
 - subjects
 
   - subNum: string
-    - students
+    - students: subCole
       - grade: number
       - attendance: number
       - numberOfTimes: number
       - createdAt: timestamp
       - updatedAt: timestamp
+    - name: string
+    - teaher: 
 
 - notifications
 
@@ -38,5 +40,6 @@
     - body: string
     - url: string
     - teacher: string
+    - isPost: boolean
     - createdAt: timestamp
     - updatedAt: timestamp
