@@ -31,7 +31,7 @@
       - createdAt: timestamp
       - updatedAt: timestamp
     - name: string
-    - teaher: 
+    - teaher:
 
 - notifications
 
@@ -40,6 +40,7 @@
     - body: string
     - url: string
     - teacher: string
+    - uid
     - isPost: boolean
     - createdAt: timestamp
     - updatedAt: timestamp
